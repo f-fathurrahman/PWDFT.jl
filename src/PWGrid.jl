@@ -73,7 +73,6 @@ function PWGrid(
 
     ecutrho = dual*ecutwfc
     RecVecs = 2*pi*inv(Matrix(LatVecs'))
-    # XXX RecVecs are stored by rows
     CellVolume = abs(det(LatVecs))
     #
     LatVecsLen = Array{Float64}(undef,3)
