@@ -329,3 +329,9 @@ Books:
 
 - Dominik Marx and Jürg Hutter. *Ab Initio Molecular Dynamics: Basic Theory and
   Advanced Methods*. Cambridge University Press, 2009.
+
+## License
+
+PWDFT.jl is distributed under the terms of the GNU General Public License,
+version 2 (GPLv2). See the [LICENSE](LICENSE) file for the full license text.
+
