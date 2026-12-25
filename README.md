@@ -335,5 +335,3 @@ Books:
 PWDFT.jl is distributed under the terms of the GNU General Public License,
 version 2 (GPLv2). See the [LICENSE](LICENSE) file for the full license text.
 
-> **Note:** Including a license file is mandatory for registration of a package
-> in the [Julia General Registry](https://github.com/JuliaRegistries/General).
